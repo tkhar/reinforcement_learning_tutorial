@@ -1,0 +1,14 @@
+# Core
+torch>=2.5
+numpy>=1.26
+matplotlib>=3.8
+
+# Environments. The [box2d] extra pulls in the physics engine used by
+# LunarLander; it needs `swig` available at build time. On conda:
+#     conda install -c conda-forge swig
+# then `pip install gymnasium[box2d]`.
+gymnasium[box2d]>=1.0
+
+# Used by the custom car-navigation environment (Phase 2) and by Gymnasium's
+# renderers. Gymnasium installs `pygame-ce`, a drop-in replacement for pygame.
+pygame>=2.5
