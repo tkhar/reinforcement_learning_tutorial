@@ -1,21 +1,18 @@
 # RL Lab — one setup, five algorithms, side-by-side
 
-A small, readable reinforcement-learning playground for *comparing* the core
-algorithms you've studied. Every algorithm implements the **same Gymnasium
+A small, readable reinforcement-learning playground for *comparing* some core
+RL algorithms I've studied. Every algorithm implements the **same Gymnasium
 interface**, shares the **same network/buffer/logging code**, and is trained
 through the **same CLI**, so differences in the learning curves come from the
 algorithms themselves — not the plumbing.
 
 It runs on standard Gymnasium benchmarks (e.g. `LunarLander`) *and* on a custom
-2D **car-navigation** environment built with `pygame`, so you get satisfying
-visuals of an agent learning to steer to a goal while dodging obstacles.
+2D **car-navigation** environment built with `pygame`. We can see an agent learning to steer
+ to a goal while dodging obstacles.
 
 ---
 
 ## The algorithm map
-
-The single most important thing to internalize is how the action space splits
-the roster, and which design choice each algorithm is really about:
 
 | Algorithm   | On/Off-policy | Action space        | The idea it showcases                                   |
 |-------------|---------------|---------------------|---------------------------------------------------------|
@@ -64,7 +61,7 @@ Read them top to bottom as study notes.
 
 ## Setup
 
-You already have `torch`, `numpy`, `pygame`, `matplotlib`. The one extra piece is
+Need: `torch`, `numpy`, `pygame`, `matplotlib`. The one extra dependency is
 Gymnasium with the Box2D physics engine (needed for `LunarLander`), which needs
 `swig` at build time:
 
@@ -127,7 +124,7 @@ tasks.
 
 ---
 
-## A suggested study path
+<!-- ## A suggested study path
 
 1. **CartPole first (seconds to train).** Run all four discrete algorithms on
    `CartPole-v1` and `compare.py` them. Watch DQN vs PPO vs A2C vs REINFORCE
@@ -138,7 +135,7 @@ tasks.
 3. **Read the code while curves train.** Open each `algos/*.py` and map the
    comments back to the theory (TD targets, GAE, the clip, the entropy term).
 4. **Then make it visual.** Train PPO/SAC on the car environment and `play.py`
-   the result.
+   the result. -->
 
 ### Experiments worth running
 - **On- vs off-policy sample efficiency:** plot return vs *environment steps* for
